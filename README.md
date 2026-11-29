@@ -1,13 +1,29 @@
-# OpenDocument
+<!-- header:start -->
+<h1 align="center">OpenDocument</h1>
 
-<!-- posters:start -->
 <p align="center">
-  <img src="docs/posters/android.png" alt="OpenDocument – Android" width="400">
-  <img src="docs/posters/windows.png" alt="OpenDocument – Windows" width="400">
+  <a href="https://redzikowski.com/portfolio/openpdf"><img src="docs/readme/icon.png" alt="OpenDocument" width="128" height="128"></a>
 </p>
 
-<p align="center"><a href="https://redzikowski.com/portfolio/openpdf">redzikowski.com/portfolio/openpdf</a></p>
-<!-- posters:end -->
+<p align="center">
+  <strong>Czytnik, który otwiera PDF, DjVu, EPUB, DOCX i kilka innych formatów jak książkę, i edytor PDF, którego zmiany otworzy potem Acrobat.</strong><br>
+  <em>A reader that opens PDF, DjVu, EPUB, DOCX and several other formats like a book, and a PDF editor whose changes Acrobat can open later.</em>
+</p>
+
+<p align="center">
+  <a href="https://redzikowski.com/portfolio/openpdf"><img alt="download" src="https://img.shields.io/github/v/release/BlackSingularities/OpenPDF?label=download&color=fe7d37&filter=v*"></a>
+  <a href="https://buycoffee.to/adamredzikowski"><img alt="support buycoffee.to" src="https://img.shields.io/badge/support-buycoffee.to-ff5f5f"></a>
+  <img alt="Windows 10+" src="https://img.shields.io/badge/Windows-10%2B-0078D4">
+  <img alt="Android 10+" src="https://img.shields.io/badge/Android-10%2B-34A853">
+  <img alt="iPhone & iPad" src="https://img.shields.io/badge/iPhone%20%26%20iPad-iOS%2016.4%2B-555555">
+</p>
+
+<p align="center">
+  <img src="docs/readme/screenshot-1.webp" alt="Tryb książki: dwie strony obok siebie z cieniem grzbietu" width="260">
+  <img src="docs/readme/screenshot-2.webp" alt="Panel ustawień: układ rozkładówki, papier i przycinanie marginesów" width="260">
+  <img src="docs/readme/screenshot-3.webp" alt="Ciągłe przewijanie w pionie z numerem strony" width="260">
+</p>
+<!-- header:end -->
 
 **Otwarty czytnik dokumentów i pełnoprawny edytor PDF dla Androida i iOS** – PDF, DjVu, EPUB, FB2, DOCX, ODT, RTF, Markdown, HTML i tekst; czytanie w trybie książki, adnotacje zapisywane w standardzie PDF, podpisy, formularze i pełna praca na stronach.
 
@@ -114,3 +130,14 @@ MIT. Wersja na Androida wykorzystuje [PdfBox-Android](https://github.com/TomRous
 **Projekt i wykonanie: [redzikowski.com](https://redzikowski.com)**
 
 <a href="https://buycoffee.to/adamredzikowski" target="_blank"><img src="https://buycoffee.to/static/img/share/share-button-dark--pl.png" style="width: 351px; height: 92px" width="351" height="92" alt="Postaw kawę dla adamredzikowski na buycoffee.to"></a>
+
+## Plakaty
+
+<!-- posters:start -->
+<p align="center">
+  <img src="docs/posters/android.png" alt="OpenDocument – Android" width="400">
+  <img src="docs/posters/windows.png" alt="OpenDocument – Windows" width="400">
+</p>
+
+<p align="center"><a href="https://redzikowski.com/portfolio/openpdf">redzikowski.com/portfolio/openpdf</a></p>
+<!-- posters:end -->
