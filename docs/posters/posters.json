@@ -36,7 +36,35 @@
         "scalanie plików",
         "hasło AES-256"
       ],
-      "meta": "Android 10 lub nowszy"
+      "meta": "Android 10 lub nowszy",
+      "en": {
+        "file": "android-en.png",
+        "title": "Every document *like a book*",
+        "lead": "PDF, DjVu, EPUB, DOCX and several other formats in one reader, with annotations that Acrobat can open later.",
+        "features": [
+          "PDF, DjVu, EPUB, DOCX, ODT",
+          "book mode",
+          "highlighter, pen and notes",
+          "forms and signatures",
+          "merging files",
+          "AES-256 password"
+        ],
+        "meta": "Android 10 or newer",
+        "shots": [
+          {
+            "caption": "Library"
+          },
+          {
+            "caption": "Reading"
+          },
+          {
+            "caption": "Annotations"
+          },
+          {
+            "caption": "Pages"
+          }
+        ]
+      }
     },
     {
       "platform": "windows",
@@ -65,7 +93,35 @@
         "scalanie i PDF z obrazów",
         "hasło AES-256"
       ],
-      "meta": "Windows 10 i 11"
+      "meta": "Windows 10 i 11",
+      "en": {
+        "file": "windows-en.png",
+        "title": "Every document *like a book*",
+        "lead": "Spreads like in a printed edition, a highlighter and notes saved in the PDF itself, and a library of recently read files.",
+        "features": [
+          "PDF, DjVu, EPUB, DOCX, ODT",
+          "tabs and page thumbnails",
+          "annotations readable in Acrobat",
+          "forms and signatures",
+          "merging and PDF from images",
+          "AES-256 password"
+        ],
+        "meta": "Windows 10 and 11",
+        "shots": [
+          {
+            "caption": "Book mode"
+          },
+          {
+            "caption": "Highlights, notes and pen"
+          },
+          {
+            "caption": "Two pages side by side"
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "en": {
+    "label": "document reader and PDF editor"
+  }
 }
