@@ -1,3 +1,7 @@
+## 2.3.2
+
+- Obok „Postaw kawę” jest teraz także link PayPal do wsparcia rozwoju.
+
 ## 2.3.1
 
 Nowe narzędzia PDF – na Androidzie, iOS i Windows, dla wszystkich obsługiwanych formatów:
