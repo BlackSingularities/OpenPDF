@@ -527,6 +527,8 @@ fun AuthorCredit(modifier: Modifier = Modifier, coffee: Boolean = false) {
         if (coffee) {
             Spacer(Modifier.height(8.dp))
             Btn(L("☕  Postaw kawę", "☕  Buy me a coffee"), null, { browse("https://buycoffee.to/adamredzikowski") }, kind = BtnKind.SOFT)
+            Spacer(Modifier.height(8.dp))
+            Btn(L("Wesprzyj przez PayPal", "Support via PayPal"), null, { browse("https://paypal.me/AdamRedzikowski") }, kind = BtnKind.SOFT)
         }
     }
 }
